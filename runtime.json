@@ -1,0 +1,27 @@
+{
+  "$schema": "https://launchformat.org/v1/avatar-runtime.schema.json",
+  "preferred_runtime": "ratichat",
+  "compatible_runtimes": [
+    {
+      "id": "ratichat",
+      "version": ">=0.1.0"
+    },
+    {
+      "id": "elizaos",
+      "version": ">=2.0.0-alpha",
+      "plugin": "@cenetex/app-moonbridge"
+    },
+    {
+      "id": "fargate"
+    }
+  ],
+  "minimum_resources": {
+    "memory_mb": 256,
+    "disk_mb": 1024,
+    "cpu_cores": 1
+  },
+  "startup": {
+    "timeout_seconds": 60,
+    "ready_signal": "Avatar online and polling."
+  }
+}

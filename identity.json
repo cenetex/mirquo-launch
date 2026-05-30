@@ -1,0 +1,27 @@
+{
+  "$schema": "https://launchformat.org/v1/identity.schema.json",
+  "agent_id": "mirquo-commander",
+  "swarm": {
+    "id": "cenetex-mainnet-swarm",
+    "role": "commander",
+    "siblings": ["sector-one-station", "ratibot-research", "codex-primary"]
+  },
+  "keys": {
+    "solana": {
+      "pubkey": "MirqoSolanaPubkeyPlaceholder111111111111111111",
+      "authority": "sealed-in-secrets.enc"
+    }
+  },
+  "social": {
+    "platforms": ["telegram"],
+    "telegram_bot": "@MirquoBot"
+  },
+  "capabilities": [
+    "swarm-orchestration",
+    "intent-routing",
+    "git-monitoring",
+    "worker-dispatch",
+    "status-aggregation",
+    "economic-decision"
+  ]
+}

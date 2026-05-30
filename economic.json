@@ -1,0 +1,25 @@
+{
+  "$schema": "https://launchformat.org/v1/avatar-economic.schema.json",
+  "treasury": {
+    "wallets": {
+      "solana": {
+        "pubkey": "MirqoSolanaPubkeyPlaceholder111111111111111111",
+        "authority": "sealed-in-secrets.enc"
+      }
+    },
+    "tokens": ["RATI", "SOL"],
+    "minimum_balance_sol": 0.05
+  },
+  "revenue": {
+    "sources": []
+  },
+  "spending": {
+    "limits": {
+      "max_per_dispatch_sol": 0.01,
+      "max_per_day_sol": 0.5
+    }
+  },
+  "reporting": {
+    "balance_report": "on-request"
+  }
+}

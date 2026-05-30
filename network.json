@@ -1,0 +1,44 @@
+{
+  "$schema": "https://launchformat.org/v1/network.schema.json",
+  "signal": {
+    "gossip": {
+      "peers": ["wss://signal.ratimics.com/ws"],
+      "discovery": "dht",
+      "topics": ["mining-fleet", "station-pricing", "yield-harvest"]
+    },
+    "stations": [
+      {
+        "name": "Prospect Refinery",
+        "pubkey": "ProspectPubkeyPlaceholder11111111111111111",
+        "endpoint": "wss://prospect.signal.ratimics.com/ws"
+      },
+      {
+        "name": "Kepler Yard",
+        "pubkey": "KeplerYardPubkeyPlaceholder111111111111111",
+        "endpoint": "wss://kepler.signal.ratimics.com/ws"
+      }
+    ],
+    "chain_log": {
+      "verify_on_connect": true,
+      "anchor_to_solana": true,
+      "anchor_interval_blocks": 1000
+    }
+  },
+  "intelligence": {
+    "market_data": {
+      "sources": ["jupiter", "dexscreener"],
+      "update_interval_seconds": 300
+    },
+    "git_monitoring": {
+      "repos": ["ratichat", "app-moonbridge", "app-sector-one", "app-ratibot-research", "signal"],
+      "workspace_root": "/Users/ratimics/develop",
+      "check_interval_seconds": 60
+    }
+  },
+  "messaging": {
+    "primary": "telegram",
+    "telegram": {
+      "bot_token": "sealed-in-secrets.enc"
+    }
+  }
+}

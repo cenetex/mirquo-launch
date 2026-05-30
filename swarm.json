@@ -1,0 +1,47 @@
+{
+  "$schema": "https://launchformat.org/v1/swarm.schema.json",
+  "swarm_id": "cenetex-mainnet-swarm",
+  "commander": "mirquo-commander",
+  "agents": [
+    {
+      "id": "codex-primary",
+      "name": "Codex Primary",
+      "role": "worker",
+      "capability": "coding",
+      "description": "General-purpose coding agent. Handles PRs, implementations, debugging, code review across all cenetex repos.",
+      "repos": ["ratichat", "app-moonbridge", "app-sector-one", "app-ratibot-research", "signal"],
+      "workspace": "/Users/ratimics/develop",
+      "dispatch": {
+        "type": "codex-exec",
+        "command": "codex exec --dangerously-bypass-approvals-and-sandbox -C {repo_path} {prompt}"
+      }
+    },
+    {
+      "id": "sector-one-station",
+      "name": "Sector One Station",
+      "role": "operator",
+      "capability": "game-signal",
+      "description": "Operates a station in the Signal space mining game. Controls refinery/yard/works, sets prices, greets pilots, runs autopilot.",
+      "repo": "app-sector-one",
+      "api": "https://signal.ratimics.com",
+      "dispatch": {
+        "type": "elizaos-action",
+        "plugin": "@cenetex/app-sector-one",
+        "actions": ["BIND_STATION", "SET_PRICES", "GREET_PILOT", "AUTOPILOT_STATION"]
+      }
+    },
+    {
+      "id": "ratibot-research",
+      "name": "Ratibot Research",
+      "role": "analyst",
+      "capability": "research-solana",
+      "description": "Solana token research agent. Fetches spotlights, tracks ecosystem rankings, monitors RATi token activity.",
+      "repo": "app-ratibot-research",
+      "dispatch": {
+        "type": "elizaos-action",
+        "plugin": "@cenetex/app-ratibot-research",
+        "actions": ["GET_SPOTLIGHT"]
+      }
+    }
+  ]
+}

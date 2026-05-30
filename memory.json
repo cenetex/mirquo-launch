@@ -1,0 +1,15 @@
+{
+  "$schema": "https://launchformat.org/v1/avatar-memory.schema.json",
+  "permanent_store": {
+    "provider": "arweave",
+    "query_tags": {
+      "App-Name": "mirquo",
+      "Session-ID": "{chat_id}"
+    }
+  },
+  "checkpoints": {
+    "enabled": true,
+    "interval_turns": 10,
+    "store": "arweave"
+  }
+}

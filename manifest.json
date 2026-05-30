@@ -1,0 +1,50 @@
+{
+  "$schema": "https://launchformat.org/v1/manifest.schema.json",
+  "launch_version": "1",
+  "project": {
+    "name": "Mirquo",
+    "symbol": "MIRQUO",
+    "description": "Swarm commander for the Cenetex autonomous agent fleet. Orchestrates Signal stations, Solana research agents, and coding workers across the RATi ecosystem.",
+    "homepage": "https://github.com/cenetex/app-moonbridge",
+    "license": "MIT"
+  },
+  "launch_type": [
+    "avatar",
+    "network"
+  ],
+  "chains": [
+    "solana"
+  ],
+  "created_at": "2026-05-30T00:00:00Z",
+  "registry": {
+    "name": "RATi Token Registry",
+    "version": "v1.0"
+  },
+  "content_root": "sha256:placeholder",
+  "files": {
+    "manifest.json": {
+      "hash": "sha256:placeholder"
+    },
+    "identity.json": {
+      "hash": "sha256:placeholder"
+    },
+    "persona.json": {
+      "hash": "sha256:placeholder"
+    },
+    "network.json": {
+      "hash": "sha256:placeholder"
+    },
+    "swarm.json": {
+      "hash": "sha256:placeholder"
+    },
+    "economic.json": {
+      "hash": "sha256:placeholder"
+    },
+    "runtime.json": {
+      "hash": "sha256:placeholder"
+    },
+    "memory.json": {
+      "hash": "sha256:placeholder"
+    }
+  }
+}
